@@ -4,7 +4,6 @@ import java.io.BufferedReader
 import java.io.File
 import java.io.IOException
 import java.io.InputStreamReader
-import java.util.*
 import kotlin.system.exitProcess
 
 
@@ -46,7 +45,7 @@ private fun runPrompt() {
 
 private fun run(source: String) {
     val scanner = Scanner(source)
-    val tokens = scanner.tokens()
+    val tokens = scanner.scanTokens()
 
     // For now, just print the tokens
     for (tok in tokens) {
